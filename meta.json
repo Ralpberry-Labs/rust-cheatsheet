@@ -1,0 +1,5 @@
+{
+  "description": "Rust cheat sheet with tested examples: ownership, borrowing, lifetimes, String vs &str, structs, enums and pattern matching, traits, generics, error handling with Result and ?, iterators, smart pointers, concurrency, async and Cargo commands. Rust 2024 edition.",
+  "topics": ["rust", "rust-lang", "rust-cheatsheet", "cheatsheet", "ownership", "borrow-checker", "cargo", "traits", "iterators", "error-handling", "learn-rust", "rust-tutorial", "systems-programming"],
+  "pages": true
+}
